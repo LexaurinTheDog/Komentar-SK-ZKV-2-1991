@@ -120,6 +120,13 @@ Odsek 7 upravuje odmenu rozhodcu vo výške podľa § 15 ods. 2 a cestovné náh
 
 Príklad: U zamestnávateľa pôsobia tri odborové organizácie s 120, 70 a 60 členmi. Ak sa nedohodnú na spoločnom postupe, zamestnávateľ môže uzatvoriť zmluvu s najväčšou organizáciou (120), alebo s dvoma menšími, ktorých súčet (130) prevyšuje 120. Ak sporné je samotné určenie počtu členov, rozhodne rozhodca podľa odseku 4.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/16/2021](https://obcan.justice.sk/content/public/item/3452a0ab-906e-4ebe-b876-fba127a17f7b) — 27. 7. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-16-2021.md)
+  > „Kasačný súd má za to, že krajský súd správne právne posúdil vec, keď uzavrel, že z ustanovenia § 3a ZoKV vo väzbe na účel a celkovú systematiku Zákona o kolektívnom vyjednávaní jednoznačne vyplýva, že rozhodca v spore o reprezentatívnu odborovú organizáciu rozhoduje ako súkromnoprávny subjekt a nie ako orgán verejnej správy.“
+  >
+  > „Takto ustanovený rozhodca potom nezávisle overí počet členov každej z odborovej organizácií a určí organizáciu s najväčším počtom členov. Uvedené rozhodovanie rozhodcu je preto potrebné chápať ako právnu možnosť strán vyriešiť si vzájomný čiastkový spor o určenie spôsobilého zmluvného subjektu v procese uzatvárania kolektívnej zmluvy. Nemožno ho považovať za výkon verejnej správy a najmä nie za prenesený výkon štátnej správy, ktorý by zákonodarca zákonom preniesol na rozhodcu z orgánov štátnej správy či samosprávy.“
+
 #### Platnosť a účinnosť kolektívnych zmlúv
 
 ### § 4
@@ -151,6 +158,11 @@ Odsek 2 zakotvuje čiastočnú neplatnosť: neplatná je len tá časť zmluvy, 
 Odsek 3 určuje, že kolektívna zmluva vyššieho stupňa sa uzatvára pre odvetvie, a pre časť odvetvia len vtedy, ak sa na tom zmluvné strany dohodli. Zmluva musí obsahovať označenie odvetvia (kód štatistickej klasifikácie na úrovni divízie) alebo časti odvetvia (kód na úrovni skupiny, teda jemnejšie členenie). Označenie sa odvodzuje zo zoznamu zamestnávateľov, za ktorých je zmluva uzatvorená. Tento údaj je rozhodujúci pre rozšírenú záväznosť podľa § 5 ods. 2 písm. a) bodu 2 a pre reprezentatívnosť podľa § 7.
 
 Príklad: Ak podniková zmluva priznáva príplatok za prácu v sobotu nižší, než ustanovuje kolektívna zmluva vyššieho stupňa záväzná pre zamestnávateľa, je toto ustanovenie podnikovej zmluvy neplatné a zamestnanci majú nárok v rozsahu zmluvy vyššieho stupňa; ostatné ustanovenia podnikovej zmluvy platia ďalej.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4CdoPr/1/2023](https://obcan.justice.sk/content/public/item/12272f0c-1ffc-4b92-9886-591d6ed903a3) — 25. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4CdoPr-1-2023.md)
+  > „Na záver možno uzavrieť, že dojednanie možnosti vypovedať Dohodu o uvoľnení (časť G bode 8), predstavuje možnosť zmeniť Kolektívnu zmluvu na roky 2015 - 2019 jednostranne, čím toto dojednanie nespĺňa podmienky ustanovenia § 4 ods. 1 písm. a) a § 8 ods. 5 zákona č. 2/1991 Zb., z ktorých jednoznačne vyplýva, že ustanovenia Kolektívnej zmluvy je možné meniť iba písomnou dohodou s podpismi oboch zmluvných strán na tej istej listine a zákonným postupom stanoveným pre uzavretie Kolektívnej zmluvy. Tá časť Kolektívnej zmluvy, ktorá je s tým v rozpore, je neplatná t. j. aj jej ustanovenie o práve vypovedať Dohodu o uvoľnení.“
 
 ### § 5
 
@@ -205,6 +217,11 @@ Odsek 2 určuje začiatok a koniec účinnosti: účinnosť sa začína prvým d
 Odsek 3 je osobitným pravidlom pre štátnu službu. Ak sa neuzavrela kolektívna zmluva vyššieho stupňa so štátom ako zamestnávateľom podľa § 2 ods. 3 písm. c) a uplynulo obdobie podnikovej kolektívnej zmluvy v služobnom úrade, účinnosť tejto podnikovej zmluvy sa zo zákona predlžuje až do nadobudnutia účinnosti novej kolektívnej zmluvy vyššieho stupňa. Ide o ochranu pred vznikom „bezzmluvného“ stavu v služobných úradoch, kde obsah podnikových zmlúv nadväzuje na zmluvu vyššieho stupňa. Pravidlo sa nevzťahuje na podnikové zmluvy u iných zamestnávateľov.
 
 Príklad: Podniková kolektívna zmluva podpísaná 15. marca bez určenia doby sa považuje za uzavretú na jeden rok. Ak strany chcú, aby mzdové ustanovenia pôsobili už od 1. januára toho istého roka, musia to v zmluve výslovne dojednať podľa odseku 2.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4CdoPr/1/2023](https://obcan.justice.sk/content/public/item/12272f0c-1ffc-4b92-9886-591d6ed903a3) — 25. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4CdoPr-1-2023.md)
+  > „Zákon č. 2/1991 Zb. počíta so zánikom záväzku jediným spôsobom, ktorým je uplynutie doby, na ktorú sa Kolektívna zmluva výslovne uzaviera a ak nedôjde k určeniu tejto doby, je tu nevyvrátiteľná domnienka, že sa dojednala na 1 rok (§ 6 ods. 1 zákona č. 2/1991 Zb.), pokiaľ doba účinnosti niektorých záväzkov nie je v Kolektívnej zmluve dojednaná odchylne (§ 6 ods. 2 zákona č. 2/1991 Zb.). Zákon č. 2/1991 Zb. umožňuje, aby určité záväzky prestali byť účinné skôr alebo neskôr, než sa skončí účinnosť Kolektívnej zmluvy, avšak neumožňuje, aby túto odchylnú účinnosť niektorých záväzkov ukončila jedna zo strán výpoveďou časti Kolektívnej zmluvy ešte pred ukončením účinnosti Kolektívnej zmluvy.“
 
 ### § 7 — Reprezentatívna kolektívna zmluva vyššieho stupňa
 
@@ -311,6 +328,11 @@ Odsek 4 vyžaduje, aby strany začali rokovať o novej zmluve najmenej 60 dní p
 Odsek 5 umožňuje dohodnúť v kolektívnej zmluve možnosť jej zmeny a rozsah takejto zmeny; pri zmene sa postupuje ako pri uzavieraní zmluvy, teda vrátane písomného návrhu, lehoty na odpoveď a formálnych náležitostí podľa § 4 ods. 1. Ak zmluva možnosť zmeny nepredpokladá, nemožno z tohto ustanovenia odvodiť povinnosť druhej strany o zmene rokovať.
 
 Príklad: Odborová organizácia predloží 1. septembra návrh novej podnikovej zmluvy. Zamestnávateľ musí do 1. októbra písomne odpovedať. Ak strany dohodu nedosiahnu, odbory môžu žiadať ministerstvo o určenie sprostredkovateľa až po uplynutí 60 dní od predloženia návrhu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4CdoPr/1/2023](https://obcan.justice.sk/content/public/item/12272f0c-1ffc-4b92-9886-591d6ed903a3) — 25. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4CdoPr-1-2023.md)
+  > „Dojednanie možnosti vypovedať Dohodu o uvoľnení predstavuje právo vypovedať časť Kolektívnej zmluvy čo v skutočnosti znamená právo zmeniť túto Kolektívnu zmluvu bez toho, aby sa dodržal zákonom ustanovený postup podľa § 8 zákona č. 2/1991 Zb., následkom čoho je Kolektívna zmluva aj z tohto dôvodu v uvedenej časti neplatná. Ustanovenie o práve výpovede bolo dojednané neplatne, a to tak pre rozpor s účelom a zmyslom právnej úpravy kolektívnych zmlúv, ako aj pre nedostatok spočívajúci v legislatívnej absencii možnosti „meniť” kolektívnu zmluvu uplatnením výpovede voči jej súčasti.“
 
 ### § 9 — Ukladanie kolektívnych zmlúv vyššieho stupňa a rozhodnutí rozhodcov, ktoré sa ich týkajú
 

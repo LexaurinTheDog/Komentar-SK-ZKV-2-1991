@@ -36,7 +36,7 @@ Zákon nie je formálne členený na časti; jeho ustanovenia sú zoskupené pod
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex bez skracovania a elíps; odkazy v hranatých zátvorkách (napr. [4a]) sú poznámky pod čiarou zo zdroja. Výklad vznikol bez využitia komerčných právnych databáz a vychádza zo samotného textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich uvádza zdroj. **Judikatúra nie je súčasťou tejto verzie.** Príklady vo výklade sú fiktívne a slúžia len na ilustráciu.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex bez skracovania a elíps; odkazy v hranatých zátvorkách (napr. [4a]) sú poznámky pod čiarou zo zdroja. Výklad vznikol bez využitia komerčných právnych databáz a vychádza zo samotného textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich uvádza zdroj. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Príklady vo výklade sú fiktívne a slúžia len na ilustráciu.
 
 ## Licencia
 
